@@ -1,0 +1,5 @@
+Mama Ada Provision Store
+Product: Water
+Quantity sold: 12
+Unit price: N200
+Line total: N2400

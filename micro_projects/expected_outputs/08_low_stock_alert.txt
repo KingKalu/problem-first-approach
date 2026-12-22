@@ -1,0 +1,15 @@
+Scenario 1:
+Starting stock: 10
+Sold: 7
+Remaining stock: 3
+RESTOCK SOON
+
+Scenario 2:
+Starting stock: 10
+Sold: 3
+Remaining stock: 7
+Stock is sufficient
+
+Boundary check:
+Remaining stock: 5
+RESTOCK SOON

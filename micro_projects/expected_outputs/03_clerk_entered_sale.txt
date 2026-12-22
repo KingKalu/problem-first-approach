@@ -1,0 +1,11 @@
+Example run (entered values shown after prompts):
+Product name: Milk
+Price per item (N): 750
+Quantity sold: 4
+Milk: 4 x N750 = N3000
+
+Second run:
+Product name: Rice
+Price per item (N): 1800
+Quantity sold: 3
+Rice: 3 x N1800 = N5400

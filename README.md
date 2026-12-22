@@ -9,7 +9,7 @@ A practical, project-based learning pack for teaching software engineering throu
 - `pdfs/C_Instructor_Lesson_Guide.pdf` — facilitation notes, progressive hints, a comprehensive answer key for the student prompts and exercises, worked examples, test matrix and assessment record.
 - `pdfs/D_Student_Progress_Evidence_Report.pdf` — rubric, evidence tracker, portfolio checklist and parent/guardian template.
 
-Editable source content is in `docs/`; reproducible PDF generation is in `src/render_pdfs.py`. Lesson examples are in `examples/lesson01/`.
+Editable source content is in `docs/`; reproducible PDF generation is in `src/render_pdfs.py`. Lesson examples are in `examples/lesson01/`. A sequenced library of practice projects and separate expected-output checks is in `micro_projects/`.
 
 ## Build PDFs
 

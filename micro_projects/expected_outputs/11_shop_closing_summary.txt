@@ -1,0 +1,17 @@
+Scenario 1:
+Sales revenue: N9400
+Expenses: N2300
+Net amount: N7100
+Result: POSITIVE
+
+Scenario 2:
+Sales revenue: N2300
+Expenses: N2300
+Net amount: N0
+Result: BREAK-EVEN
+
+Scenario 3:
+Sales revenue: N2000
+Expenses: N2300
+Net amount: N-300
+Result: NEGATIVE
