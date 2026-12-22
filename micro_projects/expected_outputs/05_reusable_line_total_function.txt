@@ -1,0 +1,7 @@
+Water line total: N2400
+Bread line total: N4000
+Eggs line total: N3000
+Combined total: N9400
+
+Zero quantity check:
+Line total: N0

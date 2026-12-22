@@ -1,0 +1,15 @@
+Water: N200 x 12 = N2400
+Bread: N500 x 8 = N4000
+Basket subtotal: N6400
+Discount (10%): N640
+Amount due: N5760
+
+Boundary check at N5000:
+Basket subtotal: N5000
+Discount (10%): N500
+Amount due: N4500
+
+Boundary check at N4999:
+Basket subtotal: N4999
+Discount: N0
+Amount due: N4999

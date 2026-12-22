@@ -1,0 +1,14 @@
+Scenario 1:
+Amount due: N4200
+Amount paid: N5000
+Change due: N800
+
+Scenario 2:
+Amount due: N4200
+Amount paid: N4000
+Payment is short by: N200
+
+Exact-payment variation:
+Amount due: N4200
+Amount paid: N4200
+Change due: N0

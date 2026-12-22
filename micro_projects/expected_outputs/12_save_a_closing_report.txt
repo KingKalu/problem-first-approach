@@ -1,0 +1,8 @@
+Expected contents of closing_report.txt:
+Date: 2026-05-18
+Sales revenue: N9400
+Expenses: N2300
+Net amount: N7100
+
+One acceptable terminal confirmation:
+Saved closing report to closing_report.txt

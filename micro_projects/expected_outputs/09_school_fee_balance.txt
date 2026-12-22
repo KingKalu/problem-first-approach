@@ -1,0 +1,11 @@
+Scenario 1:
+Total fees: N85000
+Amount paid: N60000
+Balance: N25000
+Status: BALANCE DUE
+
+Scenario 2:
+Total fees: N85000
+Amount paid: N85000
+Balance: N0
+Status: PAID

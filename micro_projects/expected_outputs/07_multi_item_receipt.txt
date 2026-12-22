@@ -1,0 +1,9 @@
+Receipt
+Water | 12 x N200 | N2400
+Bread | 8 x N500 | N4000
+Eggs | 20 x N150 | N3000
+Grand total: N9400
+
+After adding biscuits:
+Biscuits | 5 x N100 | N500
+Grand total: N9900

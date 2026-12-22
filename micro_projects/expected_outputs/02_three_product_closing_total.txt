@@ -1,0 +1,10 @@
+Water: N200 x 12 = N2400
+Bread: N500 x 8 = N4000
+Eggs: N150 x 20 = N3000
+Daily sales total: N9400
+
+Variation with bread quantity 10:
+Water: N200 x 12 = N2400
+Bread: N500 x 10 = N5000
+Eggs: N150 x 20 = N3000
+Daily sales total: N10400
