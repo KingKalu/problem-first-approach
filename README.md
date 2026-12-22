@@ -6,7 +6,7 @@ A practical, project-based learning pack for teaching software engineering throu
 
 - `pdfs/A_Student_Curriculum_Guide.pdf` — learning journey, six phases, projects, milestones and assessment approach.
 - `pdfs/B_Individual_Lesson_Handout.pdf` — student-facing first lesson with progressive discovery, Python examples, guided practice and unsolved independent challenges.
-- `pdfs/C_Instructor_Lesson_Guide.pdf` — facilitation notes, progressive hints, expected reasoning, worked examples, test matrix and assessment record.
+- `pdfs/C_Instructor_Lesson_Guide.pdf` — facilitation notes, progressive hints, a comprehensive answer key for the student prompts and exercises, worked examples, test matrix and assessment record.
 - `pdfs/D_Student_Progress_Evidence_Report.pdf` — rubric, evidence tracker, portfolio checklist and parent/guardian template.
 
 Editable source content is in `docs/`; reproducible PDF generation is in `src/render_pdfs.py`. Lesson examples are in `examples/lesson01/`.
